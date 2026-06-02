@@ -1,0 +1,60 @@
+{
+  "project_name": "Radiant Construction Elevator Study",
+  "project_ref": "ELEVATOR-TRAFFIC-001",
+  "prepared_by": "Site Planning Team",
+  "date": "",
+  "algorithm": "nearest",
+  "simulation_duration_min": 60,
+  "random_seed": 42,
+  "target_awt_s": 60.0,
+  "target_hc_pct": 12.0,
+  "target_interval_s": 90.0,
+  "output_dir": "lift_sim_output",
+  "report_filename": "elevator_traffic_report.pdf",
+  "building": {
+    "total_floors": 20,
+    "floor_height_m": 3.0,
+    "ground_floor": 1,
+    "occupied_population": 400
+  },
+  "lifts": [
+    {
+      "name": "Elevator 1",
+      "rated_capacity_persons": 16,
+      "rated_capacity_kg": 1200,
+      "rated_speed_mps": 0.9,
+      "door_open_time_s": 3.0,
+      "door_close_time_s": 3.5,
+      "acceleration_mps2": 0.6,
+      "loading_factor": 0.8
+    },
+    {
+      "name": "Elevator 2",
+      "rated_capacity_persons": 16,
+      "rated_capacity_kg": 1200,
+      "rated_speed_mps": 0.9,
+      "door_open_time_s": 3.0,
+      "door_close_time_s": 3.5,
+      "acceleration_mps2": 0.6,
+      "loading_factor": 0.8
+    }
+  ],
+  "shifts": [
+    {
+      "name": "Day Shift",
+      "start_hour": 7.0,
+      "end_hour": 15.0,
+      "workers": 200,
+      "break_hour": 11.5,
+      "break_duration_min": 20
+    },
+    {
+      "name": "Swing Shift",
+      "start_hour": 15.0,
+      "end_hour": 23.0,
+      "workers": 150,
+      "break_hour": 19.0,
+      "break_duration_min": 20
+    }
+  ]
+}
